@@ -207785,6 +207785,1592 @@
           "skinportListings": 4486
         }
       }
+    },
+    {
+      "date": "2026-11-29",
+      "stickers": {
+        "Sticker | FaZe Clan | Boston 2018": {
+          "price": 6.16,
+          "volume": 4,
+          "medianPrice": 5.7
+        },
+        "Sticker | Astralis (Holo) | Boston 2018": {
+          "price": 52.63,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Cloud9 (Holo) | Boston 2018": {
+          "price": 135.04,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | FaZe Clan (Foil) | Boston 2018": {
+          "price": 201.16,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Astralis | London 2018": {
+          "price": 1.98,
+          "volume": 2,
+          "medianPrice": 2
+        },
+        "Sticker | Natus Vincere (Holo) | London 2018": {
+          "price": 26.33,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Astralis (Foil) | London 2018": {
+          "price": 49.35,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Astralis | Katowice 2019": {
+          "price": 2.34,
+          "volume": 4,
+          "medianPrice": 1.93
+        },
+        "Sticker | Natus Vincere (Holo) | Katowice 2019": {
+          "price": 8.93,
+          "volume": 4,
+          "medianPrice": 10.02
+        },
+        "Sticker | s1mple (Gold) | Katowice 2019": {
+          "price": 641.58,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Astralis (Gold) | Katowice 2019": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Astralis | Berlin 2019": {
+          "price": 0.58,
+          "volume": 11,
+          "medianPrice": 0.59
+        },
+        "Sticker | Natus Vincere (Holo) | Berlin 2019": {
+          "price": 1.17,
+          "volume": 4,
+          "medianPrice": 1.17
+        },
+        "Sticker | s1mple (Gold) | Berlin 2019": {
+          "price": 81.97,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Natus Vincere | Stockholm 2021": {
+          "price": 0.15,
+          "volume": 41,
+          "medianPrice": 0.15
+        },
+        "Sticker | FaZe Clan (Holo) | Stockholm 2021": {
+          "price": 4.57,
+          "volume": 5,
+          "medianPrice": 3.76
+        },
+        "Sticker | s1mple (Gold) | Stockholm 2021": {
+          "price": 39.19,
+          "volume": 1,
+          "medianPrice": 41.22
+        },
+        "Sticker | Natus Vincere (Gold) | Stockholm 2021": {
+          "price": 13.97,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | FaZe Clan | Antwerp 2022": {
+          "price": 0.08,
+          "volume": 46,
+          "medianPrice": 0.07
+        },
+        "Sticker | Natus Vincere (Holo) | Antwerp 2022": {
+          "price": 4.03,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | s1mple (Gold) | Antwerp 2022": {
+          "price": 56.66,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | FURIA | Rio 2022": {
+          "price": 0.06,
+          "volume": 24,
+          "medianPrice": 0.06
+        },
+        "Sticker | Natus Vincere | Rio 2022": {
+          "price": 0.08,
+          "volume": 33,
+          "medianPrice": 0.06
+        },
+        "Sticker | FaZe Clan | Rio 2022": {
+          "price": 0.07,
+          "volume": 40,
+          "medianPrice": 0.06
+        },
+        "Sticker | Outsiders | Rio 2022": {
+          "price": 0.08,
+          "volume": 56,
+          "medianPrice": 0.06
+        },
+        "Sticker | Natus Vincere (Holo) | Rio 2022": {
+          "price": 2.56,
+          "volume": 4,
+          "medianPrice": 2.57
+        },
+        "Sticker | FURIA (Holo) | Rio 2022": {
+          "price": 2.77,
+          "volume": 1,
+          "medianPrice": 2.78
+        },
+        "Sticker | FaZe Clan (Holo) | Rio 2022": {
+          "price": 2.67,
+          "volume": 2,
+          "medianPrice": 2.68
+        },
+        "Sticker | s1mple (Holo) | Rio 2022": {
+          "price": 12.44,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | s1mple (Gold) | Rio 2022": {
+          "price": 110.45,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | FaZe Clan (Gold) | Rio 2022": {
+          "price": 6.94,
+          "volume": 1,
+          "medianPrice": 6.95
+        },
+        "Sticker | FURIA (Gold) | Rio 2022": {
+          "price": 7.32,
+          "volume": 1,
+          "medianPrice": 7.33
+        },
+        "Sticker | Vitality | Paris 2023": {
+          "price": 0.06,
+          "volume": 61,
+          "medianPrice": 0.05
+        },
+        "Sticker | Natus Vincere | Paris 2023": {
+          "price": 0.09,
+          "volume": 891,
+          "medianPrice": 0.08
+        },
+        "Sticker | FaZe Clan | Paris 2023": {
+          "price": 0.06,
+          "volume": 219,
+          "medianPrice": 0.05
+        },
+        "Sticker | G2 Esports | Paris 2023": {
+          "price": 0.06,
+          "volume": 48,
+          "medianPrice": 0.05
+        },
+        "Sticker | Heroic | Paris 2023": {
+          "price": 0.06,
+          "volume": 44,
+          "medianPrice": 0.05
+        },
+        "Sticker | NiKo (Glitter) | Paris 2023": {
+          "price": 0.35,
+          "volume": 2,
+          "medianPrice": 0.32
+        },
+        "Sticker | m0NESY (Glitter) | Paris 2023": {
+          "price": 0.36,
+          "volume": 11,
+          "medianPrice": 0.34
+        },
+        "Sticker | Vitality (Glitter) | Paris 2023": {
+          "price": 0.06,
+          "volume": 118,
+          "medianPrice": 0.06
+        },
+        "Sticker | NiKo (Holo) | Paris 2023": {
+          "price": 3.92,
+          "volume": 2,
+          "medianPrice": 3.9
+        },
+        "Sticker | m0NESY (Holo) | Paris 2023": {
+          "price": 4.22,
+          "volume": 3,
+          "medianPrice": 4.17
+        },
+        "Sticker | Vitality (Holo) | Paris 2023": {
+          "price": 1.1,
+          "volume": 18,
+          "medianPrice": 1.09
+        },
+        "Sticker | Natus Vincere (Holo) | Paris 2023": {
+          "price": 2.94,
+          "volume": 43,
+          "medianPrice": 2.82
+        },
+        "Sticker | NiKo (Gold) | Paris 2023": {
+          "price": 20.86,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | s1mple (Gold) | Paris 2023": {
+          "price": 36.03,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | m0NESY (Gold) | Paris 2023": {
+          "price": 33.6,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Vitality (Gold) | Paris 2023": {
+          "price": 2.36,
+          "volume": 7,
+          "medianPrice": 2.37
+        },
+        "Sticker | G2 Esports (Gold) | Paris 2023": {
+          "price": 2.21,
+          "volume": 3,
+          "medianPrice": 2.21
+        },
+        "Sticker | Vitality | Copenhagen 2024": {
+          "price": 0.06,
+          "volume": 110,
+          "medianPrice": 0.05
+        },
+        "Sticker | Natus Vincere | Copenhagen 2024": {
+          "price": 0.11,
+          "volume": 112,
+          "medianPrice": 0.07
+        },
+        "Sticker | FaZe Clan | Copenhagen 2024": {
+          "price": 0.1,
+          "volume": 147,
+          "medianPrice": 0.14
+        },
+        "Sticker | G2 Esports | Copenhagen 2024": {
+          "price": 0.06,
+          "volume": 37,
+          "medianPrice": 0.05
+        },
+        "Sticker | MOUZ | Copenhagen 2024": {
+          "price": 0.07,
+          "volume": 151,
+          "medianPrice": 0.06
+        },
+        "Sticker | Natus Vincere (Embroidered) | Copenhagen 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Vitality (Embroidered) | Copenhagen 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | donk (Embroidered) | Copenhagen 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | NiKo (Embroidered) | Copenhagen 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | donk (Holo) | Copenhagen 2024": {
+          "price": 17.9,
+          "volume": 1,
+          "medianPrice": 17.9
+        },
+        "Sticker | NiKo (Holo) | Copenhagen 2024": {
+          "price": 6.49,
+          "volume": 1,
+          "medianPrice": 5.61
+        },
+        "Sticker | m0NESY (Holo) | Copenhagen 2024": {
+          "price": 9.68,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | s1mple (Holo) | Copenhagen 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Natus Vincere (Holo) | Copenhagen 2024": {
+          "price": 6.22,
+          "volume": 6,
+          "medianPrice": 6.19
+        },
+        "Sticker | FaZe Clan (Holo) | Copenhagen 2024": {
+          "price": 7.5,
+          "volume": 7,
+          "medianPrice": 6.84
+        },
+        "Sticker | donk (Gold) | Copenhagen 2024": {
+          "price": 121.79,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | NiKo (Gold) | Copenhagen 2024": {
+          "price": 27.05,
+          "volume": 1,
+          "medianPrice": 27.05
+        },
+        "Sticker | m0NESY (Gold) | Copenhagen 2024": {
+          "price": 37.18,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | s1mple (Gold) | Copenhagen 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Natus Vincere (Gold) | Copenhagen 2024": {
+          "price": 13.24,
+          "volume": 1,
+          "medianPrice": 13.82
+        },
+        "Sticker | Team Spirit | Shanghai 2024": {
+          "price": 0.07,
+          "volume": 171,
+          "medianPrice": 0.06
+        },
+        "Sticker | FaZe Clan | Shanghai 2024": {
+          "price": 0.09,
+          "volume": 121,
+          "medianPrice": 0.07
+        },
+        "Sticker | Vitality | Shanghai 2024": {
+          "price": 0.06,
+          "volume": 13,
+          "medianPrice": 0.08
+        },
+        "Sticker | G2 Esports | Shanghai 2024": {
+          "price": 0.06,
+          "volume": 14,
+          "medianPrice": 0.05
+        },
+        "Sticker | Natus Vincere | Shanghai 2024": {
+          "price": 0.07,
+          "volume": 43,
+          "medianPrice": 0.06
+        },
+        "Sticker | Team Spirit (Embroidered) | Shanghai 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | donk (Embroidered) | Shanghai 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | NiKo (Embroidered) | Shanghai 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | m0NESY (Embroidered) | Shanghai 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | donk (Holo) | Shanghai 2024": {
+          "price": 4.6,
+          "volume": 2,
+          "medianPrice": 3.85
+        },
+        "Sticker | NiKo (Holo) | Shanghai 2024": {
+          "price": 2.44,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | m0NESY (Holo) | Shanghai 2024": {
+          "price": 2.04,
+          "volume": 7,
+          "medianPrice": 2.07
+        },
+        "Sticker | s1mple (Holo) | Shanghai 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Team Spirit (Holo) | Shanghai 2024": {
+          "price": 4.83,
+          "volume": 3,
+          "medianPrice": 4.74
+        },
+        "Sticker | FaZe Clan (Holo) | Shanghai 2024": {
+          "price": 3.99,
+          "volume": 2,
+          "medianPrice": 3.17
+        },
+        "Sticker | donk (Gold) | Shanghai 2024": {
+          "price": 38.66,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | NiKo (Gold) | Shanghai 2024": {
+          "price": 21.28,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | m0NESY (Gold) | Shanghai 2024": {
+          "price": 17.64,
+          "volume": 1,
+          "medianPrice": 17.54
+        },
+        "Sticker | s1mple (Gold) | Shanghai 2024": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Team Spirit (Gold) | Shanghai 2024": {
+          "price": 13.38,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Vitality | Austin 2025": {
+          "price": 0.06,
+          "volume": 22,
+          "medianPrice": 0.05
+        },
+        "Sticker | FaZe Clan | Austin 2025": {
+          "price": 0.06,
+          "volume": 107,
+          "medianPrice": 0.05
+        },
+        "Sticker | Natus Vincere | Austin 2025": {
+          "price": 0.06,
+          "volume": 143,
+          "medianPrice": 0.05
+        },
+        "Sticker | Team Spirit | Austin 2025": {
+          "price": 0.08,
+          "volume": 308,
+          "medianPrice": 0.07
+        },
+        "Sticker | G2 Esports | Austin 2025": {
+          "price": 0.06,
+          "volume": 40,
+          "medianPrice": 0.05
+        },
+        "Sticker | Vitality (Embroidered) | Austin 2025": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | donk (Embroidered) | Austin 2025": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | NiKo (Embroidered) | Austin 2025": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | m0NESY (Embroidered) | Austin 2025": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | TYLOO (Holo) | Austin 2025": {
+          "price": 4.32,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | NiKo (Holo) | Austin 2025": {
+          "price": 8.74,
+          "volume": 1,
+          "medianPrice": 7.52
+        },
+        "Sticker | donk (Holo) | Austin 2025": {
+          "price": 5.56,
+          "volume": 1,
+          "medianPrice": 4.92
+        },
+        "Sticker | m0NESY (Holo) | Austin 2025": {
+          "price": 5.87,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | s1mple (Holo) | Austin 2025": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | Vitality (Holo) | Austin 2025": {
+          "price": 2.1,
+          "volume": 39,
+          "medianPrice": 1.77
+        },
+        "Sticker | NiKo (Gold) | Austin 2025": {
+          "price": 54.71,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | donk (Gold) | Austin 2025": {
+          "price": 24.87,
+          "volume": 1,
+          "medianPrice": 21.4
+        },
+        "Sticker | m0NESY (Gold) | Austin 2025": {
+          "price": 42.4,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | s1mple (Gold) | Austin 2025": {
+          "price": 0,
+          "volume": 0,
+          "medianPrice": 0
+        },
+        "Sticker | TYLOO (Gold) | Austin 2025": {
+          "price": 5.79,
+          "volume": 1,
+          "medianPrice": 5.8
+        }
+      },
+      "skinportData": {
+        "Sticker | Astralis | Berlin 2019": {
+          "listings": 38,
+          "minPrice": 1.09,
+          "suggestedPrice": 0.33,
+          "vol7d": 0,
+          "vol30d": 4,
+          "vol90d": 12,
+          "avg7d": 0,
+          "avg30d": 0.37
+        },
+        "Sticker | Astralis (Foil) | London 2018": {
+          "listings": 1,
+          "minPrice": 56.26,
+          "suggestedPrice": 25.94,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 0,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | Astralis (Holo) | Boston 2018": {
+          "listings": 17,
+          "minPrice": 25.53,
+          "suggestedPrice": 25.64,
+          "vol7d": 0,
+          "vol30d": 2,
+          "vol90d": 4,
+          "avg7d": 0,
+          "avg30d": 20.34
+        },
+        "Sticker | Astralis | Katowice 2019": {
+          "listings": 35,
+          "minPrice": 1.03,
+          "suggestedPrice": 1.28,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 5,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | Astralis | London 2018": {
+          "listings": 29,
+          "minPrice": 1.69,
+          "suggestedPrice": 1.04,
+          "vol7d": 4,
+          "vol30d": 5,
+          "vol90d": 14,
+          "avg7d": 1.04,
+          "avg30d": 1.01
+        },
+        "Sticker | Cloud9 (Holo) | Boston 2018": {
+          "listings": 13,
+          "minPrice": 95.11,
+          "suggestedPrice": 77.77,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 7,
+          "avg7d": 0,
+          "avg30d": 95.17
+        },
+        "Sticker | donk (Gold) | Austin 2025": {
+          "listings": 8,
+          "minPrice": 32.81,
+          "suggestedPrice": 15.12,
+          "vol7d": 0,
+          "vol30d": 2,
+          "vol90d": 2,
+          "avg7d": 0,
+          "avg30d": 18.82
+        },
+        "Sticker | donk (Gold) | Copenhagen 2024": {
+          "listings": 17,
+          "minPrice": 53.81,
+          "suggestedPrice": 60.33,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 5,
+          "avg7d": 0,
+          "avg30d": 62.96
+        },
+        "Sticker | donk (Gold) | Shanghai 2024": {
+          "listings": 20,
+          "minPrice": 20.86,
+          "suggestedPrice": 18.73,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 1,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | donk (Holo) | Austin 2025": {
+          "listings": 9,
+          "minPrice": 9.38,
+          "suggestedPrice": 2.94,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 10,
+          "avg7d": 0,
+          "avg30d": 5.98
+        },
+        "Sticker | donk (Holo) | Copenhagen 2024": {
+          "listings": 35,
+          "minPrice": 13.27,
+          "suggestedPrice": 10.1,
+          "vol7d": 3,
+          "vol30d": 3,
+          "vol90d": 24,
+          "avg7d": 8.49,
+          "avg30d": 8.49
+        },
+        "Sticker | donk (Holo) | Shanghai 2024": {
+          "listings": 33,
+          "minPrice": 3.61,
+          "suggestedPrice": 2.75,
+          "vol7d": 0,
+          "vol30d": 2,
+          "vol90d": 8,
+          "avg7d": 0,
+          "avg30d": 3
+        },
+        "Sticker | FaZe Clan | Antwerp 2022": {
+          "listings": 156,
+          "minPrice": 1.79,
+          "suggestedPrice": 0.04,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 8,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | FaZe Clan | Austin 2025": {
+          "listings": 3,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 3,
+          "vol90d": 4,
+          "avg7d": 0,
+          "avg30d": 0.02
+        },
+        "Sticker | FaZe Clan | Boston 2018": {
+          "listings": 39,
+          "minPrice": 2.61,
+          "suggestedPrice": 3.47,
+          "vol7d": 0,
+          "vol30d": 3,
+          "vol90d": 26,
+          "avg7d": 0,
+          "avg30d": 2.7
+        },
+        "Sticker | FaZe Clan | Copenhagen 2024": {
+          "listings": 522,
+          "minPrice": 0.17,
+          "suggestedPrice": 0.05,
+          "vol7d": 1,
+          "vol30d": 19,
+          "vol90d": 56,
+          "avg7d": 0.08,
+          "avg30d": 0.08
+        },
+        "Sticker | FaZe Clan (Foil) | Boston 2018": {
+          "listings": 9,
+          "minPrice": 77.36,
+          "suggestedPrice": 79.38,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 0,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | FaZe Clan (Gold) | Rio 2022": {
+          "listings": 9,
+          "minPrice": 6.38,
+          "suggestedPrice": 3.02,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 1,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | FaZe Clan (Holo) | Copenhagen 2024": {
+          "listings": 19,
+          "minPrice": 6.64,
+          "suggestedPrice": 4.39,
+          "vol7d": 4,
+          "vol30d": 13,
+          "vol90d": 45,
+          "avg7d": 6.83,
+          "avg30d": 6.84
+        },
+        "Sticker | FaZe Clan (Holo) | Rio 2022": {
+          "listings": 29,
+          "minPrice": 1.81,
+          "suggestedPrice": 1.47,
+          "vol7d": 0,
+          "vol30d": 2,
+          "vol90d": 9,
+          "avg7d": 0,
+          "avg30d": 1.23
+        },
+        "Sticker | FaZe Clan (Holo) | Shanghai 2024": {
+          "listings": 11,
+          "minPrice": 2.8,
+          "suggestedPrice": 2.51,
+          "vol7d": 0,
+          "vol30d": 10,
+          "vol90d": 17,
+          "avg7d": 0,
+          "avg30d": 2.28
+        },
+        "Sticker | FaZe Clan (Holo) | Stockholm 2021": {
+          "listings": 209,
+          "minPrice": 1.99,
+          "suggestedPrice": 2.38,
+          "vol7d": 5,
+          "vol30d": 15,
+          "vol90d": 61,
+          "avg7d": 2.12,
+          "avg30d": 2.49
+        },
+        "Sticker | FaZe Clan | Paris 2023": {
+          "listings": 1763,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 57,
+          "vol30d": 61,
+          "vol90d": 157,
+          "avg7d": 0.02,
+          "avg30d": 0.02
+        },
+        "Sticker | FaZe Clan | Rio 2022": {
+          "listings": 0,
+          "minPrice": null,
+          "suggestedPrice": 0.04,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 6,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | FaZe Clan | Shanghai 2024": {
+          "listings": 188,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.04,
+          "vol7d": 3,
+          "vol30d": 12,
+          "vol90d": 34,
+          "avg7d": 0.02,
+          "avg30d": 0.02
+        },
+        "Sticker | FURIA (Gold) | Rio 2022": {
+          "listings": 14,
+          "minPrice": 3.79,
+          "suggestedPrice": 4.34,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 9,
+          "avg7d": 0,
+          "avg30d": 5.93
+        },
+        "Sticker | FURIA (Holo) | Rio 2022": {
+          "listings": 20,
+          "minPrice": 1.58,
+          "suggestedPrice": 1.41,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 8,
+          "avg7d": 0,
+          "avg30d": 1.56
+        },
+        "Sticker | FURIA | Rio 2022": {
+          "listings": 31,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 1,
+          "vol30d": 3,
+          "vol90d": 4,
+          "avg7d": 0.02,
+          "avg30d": 0.02
+        },
+        "Sticker | G2 Esports | Austin 2025": {
+          "listings": 1261,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 9,
+          "vol90d": 12,
+          "avg7d": 0,
+          "avg30d": 0.02
+        },
+        "Sticker | G2 Esports | Copenhagen 2024": {
+          "listings": 1590,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 6,
+          "vol90d": 57,
+          "avg7d": 0,
+          "avg30d": 0.02
+        },
+        "Sticker | G2 Esports (Gold) | Paris 2023": {
+          "listings": 479,
+          "minPrice": 1.44,
+          "suggestedPrice": 1.36,
+          "vol7d": 0,
+          "vol30d": 6,
+          "vol90d": 26,
+          "avg7d": 0,
+          "avg30d": 1.53
+        },
+        "Sticker | G2 Esports | Paris 2023": {
+          "listings": 2291,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 2,
+          "vol90d": 14,
+          "avg7d": 0,
+          "avg30d": 0.02
+        },
+        "Sticker | G2 Esports | Shanghai 2024": {
+          "listings": 2314,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 1,
+          "vol30d": 2,
+          "vol90d": 6,
+          "avg7d": 0.02,
+          "avg30d": 0.02
+        },
+        "Sticker | Heroic | Paris 2023": {
+          "listings": 10687,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 7,
+          "vol30d": 16,
+          "vol90d": 75,
+          "avg7d": 0.02,
+          "avg30d": 0.02
+        },
+        "Sticker | m0NESY (Glitter) | Paris 2023": {
+          "listings": 155,
+          "minPrice": 0.87,
+          "suggestedPrice": 0.18,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 3,
+          "avg7d": 0,
+          "avg30d": 0.2
+        },
+        "Sticker | m0NESY (Gold) | Austin 2025": {
+          "listings": 1,
+          "minPrice": 40.67,
+          "suggestedPrice": 22.33,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 0,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | m0NESY (Gold) | Copenhagen 2024": {
+          "listings": 6,
+          "minPrice": 18.97,
+          "suggestedPrice": 19.92,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 1,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | m0NESY (Gold) | Paris 2023": {
+          "listings": 18,
+          "minPrice": 22.12,
+          "suggestedPrice": 17.16,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 6,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | m0NESY (Gold) | Shanghai 2024": {
+          "listings": 3,
+          "minPrice": 17.7,
+          "suggestedPrice": 10.7,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 1,
+          "avg7d": 0,
+          "avg30d": 7.81
+        },
+        "Sticker | m0NESY (Holo) | Austin 2025": {
+          "listings": 7,
+          "minPrice": 4.48,
+          "suggestedPrice": 3.21,
+          "vol7d": 0,
+          "vol30d": 2,
+          "vol90d": 4,
+          "avg7d": 0,
+          "avg30d": 4.45
+        },
+        "Sticker | m0NESY (Holo) | Copenhagen 2024": {
+          "listings": 37,
+          "minPrice": 4.67,
+          "suggestedPrice": 4.92,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 38,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | m0NESY (Holo) | Paris 2023": {
+          "listings": 84,
+          "minPrice": 1.65,
+          "suggestedPrice": 2.41,
+          "vol7d": 1,
+          "vol30d": 8,
+          "vol90d": 16,
+          "avg7d": 1.54,
+          "avg30d": 1.98
+        },
+        "Sticker | m0NESY (Holo) | Shanghai 2024": {
+          "listings": 8,
+          "minPrice": 1.05,
+          "suggestedPrice": 1.02,
+          "vol7d": 0,
+          "vol30d": 2,
+          "vol90d": 3,
+          "avg7d": 0,
+          "avg30d": 3.16
+        },
+        "Sticker | MOUZ | Copenhagen 2024": {
+          "listings": 253,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 1,
+          "vol30d": 4,
+          "vol90d": 28,
+          "avg7d": 0.02,
+          "avg30d": 0.02
+        },
+        "Sticker | Natus Vincere | Austin 2025": {
+          "listings": 1145,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 2,
+          "vol90d": 11,
+          "avg7d": 0,
+          "avg30d": 0.02
+        },
+        "Sticker | Natus Vincere | Copenhagen 2024": {
+          "listings": 466,
+          "minPrice": 0.12,
+          "suggestedPrice": 0.05,
+          "vol7d": 3,
+          "vol30d": 7,
+          "vol90d": 37,
+          "avg7d": 0.11,
+          "avg30d": 0.08
+        },
+        "Sticker | Natus Vincere (Gold) | Copenhagen 2024": {
+          "listings": 133,
+          "minPrice": 9.09,
+          "suggestedPrice": 7.24,
+          "vol7d": 0,
+          "vol30d": 3,
+          "vol90d": 12,
+          "avg7d": 0,
+          "avg30d": 7.2
+        },
+        "Sticker | Natus Vincere (Gold) | Stockholm 2021": {
+          "listings": 12,
+          "minPrice": 12.17,
+          "suggestedPrice": 7.81,
+          "vol7d": 0,
+          "vol30d": 4,
+          "vol90d": 14,
+          "avg7d": 0,
+          "avg30d": 10.66
+        },
+        "Sticker | Natus Vincere (Holo) | Antwerp 2022": {
+          "listings": 181,
+          "minPrice": 2.32,
+          "suggestedPrice": 2.33,
+          "vol7d": 4,
+          "vol30d": 14,
+          "vol90d": 41,
+          "avg7d": 2.38,
+          "avg30d": 2.25
+        },
+        "Sticker | Natus Vincere (Holo) | Berlin 2019": {
+          "listings": 45,
+          "minPrice": 0.66,
+          "suggestedPrice": 0.62,
+          "vol7d": 0,
+          "vol30d": 4,
+          "vol90d": 5,
+          "avg7d": 0,
+          "avg30d": 0.79
+        },
+        "Sticker | Natus Vincere (Holo) | Copenhagen 2024": {
+          "listings": 113,
+          "minPrice": 3.87,
+          "suggestedPrice": 3.63,
+          "vol7d": 0,
+          "vol30d": 18,
+          "vol90d": 58,
+          "avg7d": 0,
+          "avg30d": 3.35
+        },
+        "Sticker | Natus Vincere (Holo) | Katowice 2019": {
+          "listings": 39,
+          "minPrice": 5.86,
+          "suggestedPrice": 5.95,
+          "vol7d": 1,
+          "vol30d": 3,
+          "vol90d": 7,
+          "avg7d": 4.44,
+          "avg30d": 5.81
+        },
+        "Sticker | Natus Vincere (Holo) | London 2018": {
+          "listings": 18,
+          "minPrice": 13.26,
+          "suggestedPrice": 13.43,
+          "vol7d": 4,
+          "vol30d": 4,
+          "vol90d": 4,
+          "avg7d": 11.93,
+          "avg30d": 11.93
+        },
+        "Sticker | Natus Vincere (Holo) | Paris 2023": {
+          "listings": 263,
+          "minPrice": 1.47,
+          "suggestedPrice": 1.7,
+          "vol7d": 11,
+          "vol30d": 103,
+          "vol90d": 254,
+          "avg7d": 1.61,
+          "avg30d": 1.93
+        },
+        "Sticker | Natus Vincere (Holo) | Rio 2022": {
+          "listings": 28,
+          "minPrice": 1.88,
+          "suggestedPrice": 1.48,
+          "vol7d": 0,
+          "vol30d": 3,
+          "vol90d": 9,
+          "avg7d": 0,
+          "avg30d": 1.23
+        },
+        "Sticker | Natus Vincere | Paris 2023": {
+          "listings": 318,
+          "minPrice": 0.1,
+          "suggestedPrice": 0.03,
+          "vol7d": 70,
+          "vol30d": 100,
+          "vol90d": 212,
+          "avg7d": 0.1,
+          "avg30d": 0.1
+        },
+        "Sticker | Natus Vincere | Rio 2022": {
+          "listings": 64,
+          "minPrice": 0.03,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 2,
+          "vol90d": 3,
+          "avg7d": 0,
+          "avg30d": 0.03
+        },
+        "Sticker | Natus Vincere | Shanghai 2024": {
+          "listings": 1227,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 12,
+          "vol90d": 31,
+          "avg7d": 0,
+          "avg30d": 0.02
+        },
+        "Sticker | Natus Vincere | Stockholm 2021": {
+          "listings": 216,
+          "minPrice": 0.15,
+          "suggestedPrice": 0.07,
+          "vol7d": 0,
+          "vol30d": 8,
+          "vol90d": 14,
+          "avg7d": 0,
+          "avg30d": 0.15
+        },
+        "Sticker | NiKo (Glitter) | Paris 2023": {
+          "listings": 145,
+          "minPrice": 0.45,
+          "suggestedPrice": 0.21,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 3,
+          "avg7d": 0,
+          "avg30d": 0.38
+        },
+        "Sticker | NiKo (Gold) | Austin 2025": {
+          "listings": 4,
+          "minPrice": 34.22,
+          "suggestedPrice": 20.43,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 0,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | NiKo (Gold) | Copenhagen 2024": {
+          "listings": 4,
+          "minPrice": 24.7,
+          "suggestedPrice": 14.84,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 1,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | NiKo (Gold) | Paris 2023": {
+          "listings": 11,
+          "minPrice": 11.76,
+          "suggestedPrice": 10.31,
+          "vol7d": 2,
+          "vol30d": 2,
+          "vol90d": 3,
+          "avg7d": 9.43,
+          "avg30d": 9.43
+        },
+        "Sticker | NiKo (Gold) | Shanghai 2024": {
+          "listings": 0,
+          "minPrice": null,
+          "suggestedPrice": 10.97,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 1,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | NiKo (Holo) | Austin 2025": {
+          "listings": 20,
+          "minPrice": 7.09,
+          "suggestedPrice": 4.91,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 1,
+          "avg7d": 0,
+          "avg30d": 7.08
+        },
+        "Sticker | NiKo (Holo) | Copenhagen 2024": {
+          "listings": 8,
+          "minPrice": 4.62,
+          "suggestedPrice": 3.7,
+          "vol7d": 0,
+          "vol30d": 2,
+          "vol90d": 6,
+          "avg7d": 0,
+          "avg30d": 3.54
+        },
+        "Sticker | NiKo (Holo) | Paris 2023": {
+          "listings": 31,
+          "minPrice": 3.63,
+          "suggestedPrice": 2.38,
+          "vol7d": 1,
+          "vol30d": 3,
+          "vol90d": 15,
+          "avg7d": 2.35,
+          "avg30d": 1.94
+        },
+        "Sticker | NiKo (Holo) | Shanghai 2024": {
+          "listings": 24,
+          "minPrice": 1.52,
+          "suggestedPrice": 1.33,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 6,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | Outsiders | Rio 2022": {
+          "listings": 38,
+          "minPrice": 0.03,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 7,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | s1mple (Gold) | Antwerp 2022": {
+          "listings": 11,
+          "minPrice": 35.89,
+          "suggestedPrice": 32.1,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 2,
+          "avg7d": 0,
+          "avg30d": 35.02
+        },
+        "Sticker | s1mple (Gold) | Berlin 2019": {
+          "listings": 4,
+          "minPrice": 57.68,
+          "suggestedPrice": 39,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 0,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | s1mple (Gold) | Katowice 2019": {
+          "listings": 3,
+          "minPrice": 438.79,
+          "suggestedPrice": 233.92,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 0,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | s1mple (Gold) | Paris 2023": {
+          "listings": 10,
+          "minPrice": 19.91,
+          "suggestedPrice": 21.18,
+          "vol7d": 0,
+          "vol30d": 2,
+          "vol90d": 2,
+          "avg7d": 0,
+          "avg30d": 16.72
+        },
+        "Sticker | s1mple (Gold) | Rio 2022": {
+          "listings": 5,
+          "minPrice": 45.56,
+          "suggestedPrice": 44.04,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 2,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | s1mple (Gold) | Stockholm 2021": {
+          "listings": 45,
+          "minPrice": 29.1,
+          "suggestedPrice": 23.18,
+          "vol7d": 2,
+          "vol30d": 6,
+          "vol90d": 15,
+          "avg7d": 21.79,
+          "avg30d": 24.64
+        },
+        "Sticker | s1mple (Holo) | Rio 2022": {
+          "listings": 5,
+          "minPrice": 6.02,
+          "suggestedPrice": 4.99,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 2,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | Team Spirit | Austin 2025": {
+          "listings": 528,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 21,
+          "avg7d": 0,
+          "avg30d": 0.02
+        },
+        "Sticker | Team Spirit (Gold) | Shanghai 2024": {
+          "listings": 5,
+          "minPrice": 6.26,
+          "suggestedPrice": 6.68,
+          "vol7d": 0,
+          "vol30d": 0,
+          "vol90d": 2,
+          "avg7d": 0,
+          "avg30d": 0
+        },
+        "Sticker | Team Spirit (Holo) | Shanghai 2024": {
+          "listings": 46,
+          "minPrice": 3.89,
+          "suggestedPrice": 3.02,
+          "vol7d": 0,
+          "vol30d": 16,
+          "vol90d": 23,
+          "avg7d": 0,
+          "avg30d": 2.93
+        },
+        "Sticker | Team Spirit | Shanghai 2024": {
+          "listings": 238,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 5,
+          "vol30d": 8,
+          "vol90d": 122,
+          "avg7d": 0.02,
+          "avg30d": 0.02
+        },
+        "Sticker | TYLOO (Gold) | Austin 2025": {
+          "listings": 13,
+          "minPrice": 3.24,
+          "suggestedPrice": 3.07,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 1,
+          "avg7d": 0,
+          "avg30d": 3.44
+        },
+        "Sticker | TYLOO (Holo) | Austin 2025": {
+          "listings": 73,
+          "minPrice": 2.31,
+          "suggestedPrice": 2.26,
+          "vol7d": 0,
+          "vol30d": 7,
+          "vol90d": 28,
+          "avg7d": 0,
+          "avg30d": 2.25
+        },
+        "Sticker | Vitality | Austin 2025": {
+          "listings": 1363,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 5,
+          "vol90d": 7,
+          "avg7d": 0,
+          "avg30d": 0.02
+        },
+        "Sticker | Vitality | Copenhagen 2024": {
+          "listings": 1928,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 8,
+          "vol30d": 10,
+          "vol90d": 64,
+          "avg7d": 0.02,
+          "avg30d": 0.02
+        },
+        "Sticker | Vitality (Glitter) | Paris 2023": {
+          "listings": 209,
+          "minPrice": 0.06,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 4,
+          "vol90d": 12,
+          "avg7d": 0,
+          "avg30d": 0.03
+        },
+        "Sticker | Vitality (Gold) | Paris 2023": {
+          "listings": 65,
+          "minPrice": 1.63,
+          "suggestedPrice": 1.37,
+          "vol7d": 1,
+          "vol30d": 7,
+          "vol90d": 18,
+          "avg7d": 1.42,
+          "avg30d": 1.26
+        },
+        "Sticker | Vitality (Holo) | Austin 2025": {
+          "listings": 52,
+          "minPrice": 1.46,
+          "suggestedPrice": 0.85,
+          "vol7d": 0,
+          "vol30d": 23,
+          "vol90d": 41,
+          "avg7d": 0,
+          "avg30d": 0.86
+        },
+        "Sticker | Vitality (Holo) | Paris 2023": {
+          "listings": 200,
+          "minPrice": 0.59,
+          "suggestedPrice": 0.67,
+          "vol7d": 2,
+          "vol30d": 12,
+          "vol90d": 54,
+          "avg7d": 0.63,
+          "avg30d": 0.8
+        },
+        "Sticker | Vitality | Paris 2023": {
+          "listings": 12213,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 1,
+          "vol30d": 2,
+          "vol90d": 21,
+          "avg7d": 0.02,
+          "avg30d": 0.02
+        },
+        "Sticker | Vitality | Shanghai 2024": {
+          "listings": 2565,
+          "minPrice": 0.02,
+          "suggestedPrice": 0.03,
+          "vol7d": 0,
+          "vol30d": 1,
+          "vol90d": 12,
+          "avg7d": 0,
+          "avg30d": 0.02
+        }
+      },
+      "averages": {
+        "Boston 2018": {
+          "avgNormal": 6.16,
+          "avgMidTier": 201.16,
+          "avgHolo": 93.835,
+          "avgGold": 0,
+          "totalVolume": 4,
+          "stickerCount": 4,
+          "skinportTotalVol7d": 0,
+          "skinportTotalVol30d": 6,
+          "skinportAvgPrice": 57.675374999999995,
+          "skinportListings": 78
+        },
+        "London 2018": {
+          "avgNormal": 1.98,
+          "avgMidTier": 49.35,
+          "avgHolo": 26.33,
+          "avgGold": 0,
+          "totalVolume": 2,
+          "stickerCount": 3,
+          "skinportTotalVol7d": 8,
+          "skinportTotalVol30d": 9,
+          "skinportAvgPrice": 27.297166666666666,
+          "skinportListings": 48
+        },
+        "Katowice 2019": {
+          "avgNormal": 2.34,
+          "avgMidTier": 0,
+          "avgHolo": 8.93,
+          "avgGold": 641.58,
+          "totalVolume": 8,
+          "stickerCount": 3,
+          "skinportTotalVol7d": 1,
+          "skinportTotalVol30d": 3,
+          "skinportAvgPrice": 170.84400000000002,
+          "skinportListings": 77
+        },
+        "Berlin 2019": {
+          "avgNormal": 0.58,
+          "avgMidTier": 0,
+          "avgHolo": 1.17,
+          "avgGold": 81.97,
+          "totalVolume": 15,
+          "stickerCount": 3,
+          "skinportTotalVol7d": 0,
+          "skinportTotalVol30d": 8,
+          "skinportAvgPrice": 22.781499999999998,
+          "skinportListings": 87
+        },
+        "Stockholm 2021": {
+          "avgNormal": 0.15,
+          "avgMidTier": 0,
+          "avgHolo": 4.57,
+          "avgGold": 26.58,
+          "totalVolume": 47,
+          "stickerCount": 4,
+          "skinportTotalVol7d": 7,
+          "skinportTotalVol30d": 33,
+          "skinportAvgPrice": 12.480374999999999,
+          "skinportListings": 482
+        },
+        "Antwerp 2022": {
+          "avgNormal": 0.08,
+          "avgMidTier": 0,
+          "avgHolo": 4.03,
+          "avgGold": 56.66,
+          "totalVolume": 46,
+          "stickerCount": 3,
+          "skinportTotalVol7d": 4,
+          "skinportTotalVol30d": 15,
+          "skinportAvgPrice": 15.333333333333334,
+          "skinportListings": 348
+        },
+        "Rio 2022": {
+          "avgNormal": 0.07250000000000001,
+          "avgMidTier": 0,
+          "avgHolo": 5.109999999999999,
+          "avgGold": 41.57,
+          "totalVolume": 162,
+          "stickerCount": 11,
+          "skinportTotalVol7d": 1,
+          "skinportTotalVol30d": 12,
+          "skinportAvgPrice": 7.716499999999999,
+          "skinportListings": 243
+        },
+        "Paris 2023": {
+          "avgNormal": 0.066,
+          "avgMidTier": 0.25666666666666665,
+          "avgHolo": 3.045,
+          "avgGold": 19.012,
+          "totalVolume": 1470,
+          "stickerCount": 17,
+          "skinportTotalVol7d": 153,
+          "skinportTotalVol30d": 330,
+          "skinportAvgPrice": 4.448470588235295,
+          "skinportListings": 28942
+        },
+        "Copenhagen 2024": {
+          "avgNormal": 0.08,
+          "avgMidTier": 0,
+          "avgHolo": 9.558,
+          "avgGold": 49.815000000000005,
+          "totalVolume": 574,
+          "stickerCount": 14,
+          "skinportTotalVol7d": 20,
+          "skinportTotalVol30d": 86,
+          "skinportAvgPrice": 11.499178571428569,
+          "skinportListings": 5131
+        },
+        "Shanghai 2024": {
+          "avgNormal": 0.07,
+          "avgMidTier": 0,
+          "avgHolo": 3.5799999999999996,
+          "avgGold": 22.74,
+          "totalVolume": 377,
+          "stickerCount": 14,
+          "skinportTotalVol7d": 9,
+          "skinportTotalVol30d": 66,
+          "skinportAvgPrice": 5.1121923076923075,
+          "skinportListings": 6682
+        },
+        "Austin 2025": {
+          "avgNormal": 0.064,
+          "avgMidTier": 0,
+          "avgHolo": 5.3180000000000005,
+          "avgGold": 31.9425,
+          "totalVolume": 663,
+          "stickerCount": 14,
+          "skinportTotalVol7d": 0,
+          "skinportTotalVol30d": 57,
+          "skinportAvgPrice": 11.151714285714283,
+          "skinportListings": 4487
+        }
+      }
     }
   ]
 }
